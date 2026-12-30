@@ -3,6 +3,19 @@
 around Phu My Hung, Ho Chi Minh City: quality screening, pickup-scenario routing simulation, manual
 review, issue tracking and reporting. Personal portfolio project, not affiliated with any company.
 
+## Case study
+
+[Read the SmartMap Ops case study (PDF)](case-study/SmartMap_Ops_Case_Study.pdf)
+
+### Diagrams
+
+[Workflow](case-study/diagrams/01_workflow.svg) | [Architecture](case-study/diagrams/02_architecture.svg) | [Review decision](case-study/diagrams/03_review_decision.svg)
+| [Root cause](case-study/diagrams/04_root_cause.svg) | [Priority](case-study/diagrams/05_priority.svg) | [Roadmap](case-study/diagrams/06_roadmap.svg)
+
+![Workflow](case-study/diagrams/01_workflow.svg)
+
+## Project overview
+
 ![QGIS overview](reports/screenshots/qgis_overview.png)
 
 ## Quick start (Windows PowerShell)
