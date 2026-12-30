@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 474">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#61788a"/></marker></defs>
+<rect width="900" height="474" fill="#f7fafc"/>
+<text x="32" y="34" font-family="Arial" font-weight="bold" font-size="20" fill="#14243A">05 Priority</text>
+<path d="M300.0 99 C300.0 118,450.0 125,450.0 142" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M600.0 99 C600.0 118,450.0 125,450.0 142" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 190 C450.0 209,225.0 216,225.0 233" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 190 C450.0 209,450.0 216,450.0 233" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 190 C450.0 209,675.0 216,675.0 233" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M225.0 281 C225.0 300,450.0 307,450.0 324" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 281 C450.0 300,450.0 307,450.0 324" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M675.0 281 C675.0 300,450.0 307,450.0 324" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="168.0" y="53" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="300.0" y="81" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Severity 1–3</text>
+<rect x="468.0" y="53" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="600.0" y="81" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Confidence 1–3</text>
+<rect x="318.0" y="144" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="172" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Add scores</text>
+<rect x="121.5" y="235" width="207" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="225.0" y="263" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">5–6 · P1</text>
+<rect x="346.5" y="235" width="207" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="263" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">4 · P2</text>
+<rect x="571.5" y="235" width="207" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="675.0" y="263" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">2–3 · P3</text>
+<rect x="318.0" y="326" width="264" height="46" rx="8" fill="#e0f3ed" stroke="#90aabd"/>
+<text x="450.0" y="354" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Review evidence</text>
+</svg>

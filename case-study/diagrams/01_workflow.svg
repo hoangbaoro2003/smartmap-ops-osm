@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 747">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#61788a"/></marker></defs>
+<rect width="900" height="747" fill="#f7fafc"/>
+<text x="32" y="34" font-family="Arial" font-weight="bold" font-size="20" fill="#14243A">01 Workflow</text>
+<path d="M450.0 99 C450.0 118,450.0 125,450.0 142" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 190 C450.0 209,300.0 216,300.0 233" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 190 C450.0 209,600.0 216,600.0 233" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M300.0 281 C300.0 300,300.0 307,300.0 324" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M600.0 281 C600.0 300,600.0 307,600.0 324" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M300.0 372 C300.0 391,450.0 398,450.0 415" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M600.0 372 C600.0 391,450.0 398,450.0 415" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 463 C450.0 482,450.0 489,450.0 506" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 554 C450.0 573,450.0 580,450.0 597" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="318.0" y="53" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="81" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">OSM snapshot</text>
+<rect x="318.0" y="144" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="172" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Prepare geometry and graph</text>
+<rect x="168.0" y="235" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="300.0" y="263" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Rule screening</text>
+<rect x="468.0" y="235" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="600.0" y="263" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">A/D distance simulation</text>
+<rect x="168.0" y="326" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="300.0" y="354" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Evidence and priority</text>
+<rect x="468.0" y="326" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="600.0" y="354" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Simulation output</text>
+<rect x="318.0" y="417" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="445" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Manual review · proposed</text>
+<rect x="318.0" y="508" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="536" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Decision and ticket · proposed</text>
+<rect x="318.0" y="599" width="264" height="46" rx="8" fill="#e0f3ed" stroke="#90aabd"/>
+<text x="450.0" y="627" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">QA and monitoring · proposed</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 565">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#61788a"/></marker></defs>
+<rect width="900" height="565" fill="#f7fafc"/>
+<text x="32" y="34" font-family="Arial" font-weight="bold" font-size="20" fill="#14243A">04 Root Cause</text>
+<path d="M450.0 99 C450.0 118,450.0 125,450.0 142" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 190 C450.0 209,225.0 216,225.0 233" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 190 C450.0 209,450.0 216,450.0 233" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 190 C450.0 209,675.0 216,675.0 233" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M300.0 372 C300.0 391,450.0 398,450.0 415" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M600.0 372 C600.0 391,675.0 398,675.0 415" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="318.0" y="53" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="81" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Review signal</text>
+<rect x="318.0" y="144" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="172" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Classify evidence</text>
+<rect x="121.5" y="235" width="207" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="225.0" y="263" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">POI attribute</text>
+<rect x="346.5" y="235" width="207" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="263" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Road geometry</text>
+<rect x="571.5" y="235" width="207" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="675.0" y="263" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Access / entrance</text>
+<rect x="168.0" y="326" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="300.0" y="354" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Routing assumption</text>
+<rect x="468.0" y="326" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="600.0" y="354" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Insufficient evidence</text>
+<rect x="121.5" y="417" width="207" height="46" rx="8" fill="#e0f3ed" stroke="#90aabd"/>
+<text x="225.0" y="445" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Map Ops review</text>
+<rect x="346.5" y="417" width="207" height="46" rx="8" fill="#e0f3ed" stroke="#90aabd"/>
+<text x="450.0" y="445" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Engineering reproduction</text>
+<rect x="571.5" y="417" width="207" height="46" rx="8" fill="#e0f3ed" stroke="#90aabd"/>
+<text x="675.0" y="445" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Collect evidence</text>
+</svg>

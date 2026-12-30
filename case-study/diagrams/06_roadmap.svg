@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 656">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#61788a"/></marker></defs>
+<rect width="900" height="656" fill="#f7fafc"/>
+<text x="32" y="34" font-family="Arial" font-weight="bold" font-size="20" fill="#14243A">06 Roadmap</text>
+<path d="M450.0 99 C450.0 118,450.0 125,450.0 142" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 190 C450.0 209,450.0 216,450.0 233" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 281 C450.0 300,450.0 307,450.0 324" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 372 C450.0 391,450.0 398,450.0 415" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M450.0 463 C450.0 482,450.0 489,450.0 506" fill="none" stroke="#61788a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="318.0" y="53" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="81" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Align snapshots</text>
+<rect x="318.0" y="144" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="172" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Review sample</text>
+<rect x="318.0" y="235" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="263" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Verify entrances</text>
+<rect x="318.0" y="326" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="354" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Compare routing</text>
+<rect x="318.0" y="417" width="264" height="46" rx="8" fill="#e8f1f9" stroke="#90aabd"/>
+<text x="450.0" y="445" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Integrate workflow</text>
+<rect x="318.0" y="508" width="264" height="46" rx="8" fill="#e0f3ed" stroke="#90aabd"/>
+<text x="450.0" y="536" text-anchor="middle" font-family="Arial" font-size="15" fill="#14243A">Measure trip outcomes</text>
+</svg>
