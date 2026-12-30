@@ -1,0 +1,10 @@
+﻿kpi,value,note
+POIs in study area,742,
+POI name completeness %,80.1,
+Venues analysed,61,named polygon venues
+Venues with entrance evidence %,0.0,entrance data not collected
+Candidate issues,686,not confirmed errors
+Reviewed samples,0,confirmed + false positive
+Median detour ratio A/D,1.012,SIMULATED
+Venues where centre pin adds >20% distance,0,SIMULATED
+Open tickets,0,

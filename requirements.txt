@@ -1,0 +1,11 @@
+shapely>=2.1
+pyproj>=3.6
+networkx>=3.0
+PyYAML>=6.0
+requests>=2.31
+matplotlib>=3.8
+pandas>=2.2
+# optional
+psycopg2-binary>=2.9
+pytest>=8
+jupyter>=1.0

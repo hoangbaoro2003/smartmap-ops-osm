@@ -1,0 +1,9 @@
+﻿rule,status,note
+M1,evaluated,
+M2,evaluated,
+M3,evaluated,
+M4,not_evaluated,no entrance data: only reports missing evidence
+M5,evaluated,
+M6,not_evaluated,no restriction relations: only service-road access checked
+M7,evaluated,
+M8,not_evaluated,input has no edit timestamps

@@ -1,0 +1,32 @@
+digraph G {
+  rankdir=LR; nodesep=0.35; ranksep=0.7; fontname="DejaVu Sans";
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, margin="0.18,0.1"];
+  edge [fontname="DejaVu Sans", fontsize=10, color="#475569", penwidth=1.4];
+  subgraph cluster1 { label="① DỮ LIỆU ĐẦU VÀO"; labeljust=l; fontsize=14; style="rounded,dashed"; color="#94a3b8";
+    a1 [label="data/raw/\n742 địa điểm · 4.980 đoạn đường", fillcolor="#e0e7ff", color="#4f46e5"];
+    a2 [label="config/area.yaml\nvùng + các ngưỡng", fillcolor="#fef3c7", color="#d97706"];
+    a3 [label="data/survey/entrances_field.csv\nBẠN tự đi khảo sát lối vào", fillcolor="#dcfce7", color="#16a34a"];
+  }
+  subgraph cluster2 { label="② CHẠY: python run_pipeline.py"; labeljust=l; fontsize=14; style="rounded,dashed"; color="#94a3b8";
+    b1 [label="common.py\nnạp dữ liệu + dựng\nbản đồ đường cho xe máy", fillcolor="#e0e7ff", color="#4f46e5"];
+    b2 [label="quality_checks.py\n8 luật kiểm tra M1–M8\n→ 686 ca nghi ngờ", fillcolor="#e0e7ff", color="#4f46e5"];
+    b3 [label="pickup_validation.py\nso sánh điểm đón A/B/C/D\n→ mô phỏng đường đi", fillcolor="#e0e7ff", color="#4f46e5"];
+    b4 [label="review_metrics.py\nhàng đợi kiểm tay,\nđộ chính xác, vé xử lý", fillcolor="#e0e7ff", color="#4f46e5"];
+    b5 [label="build_report.py\ndashboard + báo cáo", fillcolor="#e0e7ff", color="#4f46e5"];
+    b1 -> b2; b1 -> b3; b2 -> b4; b4 -> b5; b3 -> b5;
+  }
+  subgraph cluster3 { label="③ VIỆC CỦA BẠN (làm bằng tay)"; labeljust=l; fontsize=14; style="rounded,dashed"; color="#16a34a";
+    c1 [label="operations/reviews.csv\nđiền: đúng / sai / chưa rõ", fillcolor="#dcfce7", color="#16a34a"];
+    c2 [label="operations/issue_tracker.csv\nquản lý vé MAP-001, 002...", fillcolor="#dcfce7", color="#16a34a"];
+  }
+  subgraph cluster4 { label="④ KẾT QUẢ ĐỂ XEM"; labeljust=l; fontsize=14; style="rounded,dashed"; color="#94a3b8";
+    d1 [label="dashboard/ops_dashboard.html\n(mở bằng trình duyệt)", fillcolor="#fce7f3", color="#db2777"];
+    d2 [label="qgis/smartmap_ops.qgz\n(mở bằng QGIS)", fillcolor="#fce7f3", color="#db2777"];
+    d3 [label="reports/findings.md\nbáo cáo tự sinh", fillcolor="#fce7f3", color="#db2777"];
+    d4 [label="dashboard/data/*.csv\n→ Power BI", fillcolor="#fce7f3", color="#db2777"];
+  }
+  a1 -> b1; a2 -> b1; a3 -> b1;
+  b4 -> c1 [label="tạo danh sách\n72 ca mẫu"]; c1 -> b4 [label="đọc lại\nkết quả bạn điền", style=dashed];
+  b4 -> c2 [label="sinh vé"];
+  b5 -> d1; b5 -> d3; b5 -> d4; b3 -> d2 [label="data/processed/"]; b2 -> d2;
+}

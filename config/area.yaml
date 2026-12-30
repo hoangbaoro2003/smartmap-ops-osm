@@ -1,0 +1,17 @@
+name: "Phu My Hung and surroundings"
+bbox: [106.70, 10.72, 106.74, 10.76]   # W, S, E, N
+crs_metric: "EPSG:32648"
+data_dir: data/raw
+venue_categories: [mall, hospital, university, college, school, marketplace]
+thresholds:
+  duplicate_m: 30
+  near_miss_m: 15
+  far_from_road_m: 50      # POI or centre pin to drivable road
+  venue_service_m: 20
+  stale_years: 3
+routing:
+  origin_radius_m: 800
+  origin_count: 8
+review:
+  sample_per_type: 10
+  seed: 42

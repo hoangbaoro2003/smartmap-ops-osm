@@ -1,0 +1,123 @@
+﻿venue_id,venue,category,scenario,origins_reached,median_route_m,median_detour_ratio,pin_to_road_m,walk_gap_m,walk_target
+way/57727327,LOTTE Mart Quận 7,mall,A,8,1231,1.037,60.0,7.5,venue outline
+way/57727327,LOTTE Mart Quận 7,mall,D,8,1177,1.0,4.3,4.3,venue outline
+way/149904632,Trường Hàn Quốc HCMC Korean School,school,A,8,1623,0.948,69.5,13.9,venue outline
+way/149904632,Trường Hàn Quốc HCMC Korean School,school,D,8,1817,1.0,4.8,4.8,venue outline
+way/149904670,Trường Quốc tế Đài Loan,school,A,8,1268,1.046,19.9,0.0,venue outline
+way/149904670,Trường Quốc tế Đài Loan,school,D,8,1213,1.0,0.0,0.0,venue outline
+way/149904671,Trường Nhật Bản Thành phố Hồ Chí Minh,school,A,8,1300,0.981,44.8,0.0,venue outline
+way/149904671,Trường Nhật Bản Thành phố Hồ Chí Minh,school,D,8,1334,1.0,0.0,0.0,venue outline
+way/158708608,Bệnh viện Pháp Việt,hospital,A,8,1353,1.161,4.5,0.0,venue outline
+way/158708608,Bệnh viện Pháp Việt,hospital,D,8,1165,1.0,0.0,0.0,venue outline
+way/158971987,Bệnh viện Tim Tâm Đức,hospital,A,8,1334,0.96,5.7,0.0,venue outline
+way/158971987,Bệnh viện Tim Tâm Đức,hospital,D,8,1348,1.0,0.0,0.0,venue outline
+way/165271343,Trường Đinh Thiện Lý,school,A,8,1148,1.011,36.5,0.0,venue outline
+way/165271343,Trường Đinh Thiện Lý,school,D,8,1120,1.0,0.0,0.0,venue outline
+way/187949847,Trung tâm Chính trị phường Khánh Hội,school,A,8,1150,1.012,11.4,0.0,venue outline
+way/187949847,Trung tâm Chính trị phường Khánh Hội,school,D,8,1137,1.0,0.0,0.0,venue outline
+way/188114097,Crescent Mall,mall,A,8,1470,1.0,53.0,0.0,venue outline
+way/188114097,Crescent Mall,mall,D,8,1470,1.0,0.0,0.0,venue outline
+way/188114147,Chợ Tân Mỹ,marketplace,A,8,1208,1.039,26.3,0.9,venue outline
+way/188114147,Chợ Tân Mỹ,marketplace,D,8,1186,1.0,0.3,0.3,venue outline
+way/188114221,Trường Trung học phổ thông Nguyễn Trãi,school,A,8,1823,1.143,15.1,0.0,venue outline
+way/188114221,Trường Trung học phổ thông Nguyễn Trãi,school,D,8,1602,1.0,0.0,0.0,venue outline
+way/188114235,Trường Trung học cơ sở Khánh Hội,school,A,8,1884,1.013,29.6,1.9,venue outline
+way/188114235,Trường Trung học cơ sở Khánh Hội,school,D,8,1859,1.0,1.7,1.7,venue outline
+way/188641285,Trường Tiểu học Vĩnh Hội,school,A,8,1181,1.006,15.8,0.6,venue outline
+way/188641285,Trường Tiểu học Vĩnh Hội,school,D,8,1175,1.0,0.5,0.5,venue outline
+way/205798433,Chợ Tân Thuận,marketplace,A,8,1364,0.988,9.4,1.5,venue outline
+way/205798433,Chợ Tân Thuận,marketplace,D,8,1364,1.0,0.6,0.6,venue outline
+way/215950051,Trường Tiểu học - Trung học cơ sở - Trung học phổ thông Sao Việt,school,A,8,1255,1.028,64.9,8.3,venue outline
+way/215950051,Trường Tiểu học - Trung học cơ sở - Trung học phổ thông Sao Việt,school,D,8,1202,1.0,5.3,5.3,venue outline
+way/218446913,Trường Mầm non Ngôi Sao Tuổi Thơ - Tiểu học - Trung học cơ sở - Trung học phổ thông Hoàng Gia,school,A,8,1564,1.047,47.7,7.9,venue outline
+way/218446913,Trường Mầm non Ngôi Sao Tuổi Thơ - Tiểu học - Trung học cơ sở - Trung học phổ thông Hoàng Gia,school,D,8,1471,1.0,6.9,6.9,venue outline
+way/218852761,Trường Quốc tế Renaissance,school,A,8,1449,0.983,64.8,10.1,venue outline
+way/218852761,Trường Quốc tế Renaissance,school,D,8,1431,1.0,1.5,1.5,venue outline
+way/224451545,Trường Tiểu học Vỗ Thị Sáu,school,A,8,1554,0.853,59.2,12.4,venue outline
+way/224451545,Trường Tiểu học Vỗ Thị Sáu,school,D,8,1808,1.0,8.8,8.8,venue outline
+way/226522663,Trường PT Dân Lập Văn Hiến,school,A,8,1051,0.98,19.4,6.2,venue outline
+way/226522663,Trường PT Dân Lập Văn Hiến,school,D,8,1101,1.0,5.8,5.8,venue outline
+way/226522664,Trường ĐH Văn Hiến,university,A,8,1515,1.033,7.3,0.0,venue outline
+way/226522664,Trường ĐH Văn Hiến,university,D,8,1469,1.0,0.0,0.0,venue outline
+way/230070394,Bệnh viện Đa khoa Nguyễn Thị Thập,hospital,A,8,1274,1.013,29.8,0.0,venue outline
+way/230070394,Bệnh viện Đa khoa Nguyễn Thị Thập,hospital,D,8,1346,1.0,0.0,0.0,venue outline
+way/262495444,Trường tiểu học Tân Quy,school,A,8,1127,0.969,14.5,2.7,venue outline
+way/262495444,Trường tiểu học Tân Quy,school,D,8,1165,1.0,2.3,2.3,venue outline
+way/262495447,Trường Tiểu học Lương Thế Vinh,school,A,8,1225,0.99,36.6,7.5,venue outline
+way/262495447,Trường Tiểu học Lương Thế Vinh,school,D,8,1195,1.0,6.0,6.0,venue outline
+way/262495448,Trường Trung học phổ thông Lê Thánh Tôn,school,A,8,1126,1.039,38.3,10.5,venue outline
+way/262495448,Trường Trung học phổ thông Lê Thánh Tôn,school,D,8,1104,1.0,7.4,7.4,venue outline
+way/262495449,Trường Tiểu học Nguyễn Thị Định,school,A,8,1317,1.02,35.6,7.5,venue outline
+way/262495449,Trường Tiểu học Nguyễn Thị Định,school,D,8,1317,1.0,6.5,6.5,venue outline
+way/262495450,Trường Trung học cơ sở Nguyễn Hữu Thọ,school,A,8,1965,0.997,45.1,0.0,venue outline
+way/262495450,Trường Trung học cơ sở Nguyễn Hữu Thọ,school,D,8,2019,1.0,0.0,0.0,venue outline
+way/262630557,Chợ Tân Quy,marketplace,A,8,1200,0.999,17.2,0.1,venue outline
+way/262630557,Chợ Tân Quy,marketplace,D,8,1199,1.0,0.0,0.0,venue outline
+way/263313887,Chợ Tân Kiểng 2,marketplace,A,8,1243,1.017,16.8,0.0,venue outline
+way/263313887,Chợ Tân Kiểng 2,marketplace,D,8,1221,1.0,0.0,0.0,venue outline
+way/263506639,Trường Tiểu học Tăng Bạt Hổ B,school,A,8,1661,0.999,22.2,9.4,venue outline
+way/263506639,Trường Tiểu học Tăng Bạt Hổ B,school,D,8,1665,1.0,4.4,4.4,venue outline
+way/290134801,Trường Đại học Tôn Đức Thắng,university,A,8,1374,0.939,185.9,18.1,venue outline
+way/290134801,Trường Đại học Tôn Đức Thắng,university,D,8,1482,1.0,17.6,17.6,venue outline
+way/290172116,Trường Cao đẳng Bán công Công nghệ và Quản trị doanh nghiệp (CTIM),university,A,8,1240,1.038,8.0,0.0,venue outline
+way/290172116,Trường Cao đẳng Bán công Công nghệ và Quản trị doanh nghiệp (CTIM),university,D,8,1195,1.0,0.0,0.0,venue outline
+way/290218574,Trường Đại học Cảnh sát Nhân dân,university,A,8,1591,1.016,192.9,0.0,venue outline
+way/290218574,Trường Đại học Cảnh sát Nhân dân,university,D,8,1566,1.0,0.0,0.0,venue outline
+way/290247572,Trường Đại học Nguyễn Tất Thành (cơ sở Nguyễn Hữu Thọ),university,A,8,1368,1.056,30.6,0.0,venue outline
+way/290247572,Trường Đại học Nguyễn Tất Thành (cơ sở Nguyễn Hữu Thọ),university,D,8,1295,1.0,0.0,0.0,venue outline
+way/362000989,SC VivoCity,mall,A,8,1299,1.158,61.0,10.3,venue outline
+way/362000989,SC VivoCity,mall,D,8,1344,1.0,0.0,0.0,venue outline
+way/377422764,Trường Mầm Non Mặt Trời Bé Con,school,A,8,1372,1.001,26.8,10.3,venue outline
+way/377422764,Trường Mầm Non Mặt Trời Bé Con,school,D,8,1378,1.0,9.9,9.9,venue outline
+way/682250553,Chợ Long Kiểng,marketplace,A,8,1000,1.01,24.8,8.7,venue outline
+way/682250553,Chợ Long Kiểng,marketplace,D,8,1000,1.0,7.7,7.7,venue outline
+way/682250581,Bệnh viện Phước An,hospital,A,8,1736,1.007,13.8,3.0,venue outline
+way/682250581,Bệnh viện Phước An,hospital,D,8,1725,1.0,2.9,2.9,venue outline
+way/682412593,Trường Tiểu học Bán trú Đống Đa,school,A,8,990,1.017,19.7,3.3,venue outline
+way/682412593,Trường Tiểu học Bán trú Đống Đa,school,D,8,979,1.0,1.8,1.8,venue outline
+way/684156666,Trường Tiểu học Nguyễn Thái Bình,school,A,8,1741,1.034,25.2,0.0,venue outline
+way/684156666,Trường Tiểu học Nguyễn Thái Bình,school,D,8,1684,1.0,0.0,0.0,venue outline
+way/722589716,Trường Trung học cơ sở Nguyễn Thị Thập,school,A,8,1433,1.003,32.4,2.0,venue outline
+way/722589716,Trường Trung học cơ sở Nguyễn Thị Thập,school,D,8,1428,1.0,1.9,1.9,venue outline
+way/806359773,Trung tâm Học tập Cộng đồng Phường 10,college,A,8,1279,1.003,10.5,3.9,venue outline
+way/806359773,Trung tâm Học tập Cộng đồng Phường 10,college,D,8,1275,1.0,3.9,3.9,venue outline
+way/838400064,Trường Tiểu học Đặng Thùy Trâm,school,A,8,1940,1.0,23.7,2.3,venue outline
+way/838400064,Trường Tiểu học Đặng Thùy Trâm,school,D,8,1921,1.0,2.3,2.3,venue outline
+way/961031442,Trường Tiểu học Lê Văn Tám,school,A,8,1828,1.031,69.3,13.3,venue outline
+way/961031442,Trường Tiểu học Lê Văn Tám,school,D,8,1775,1.0,13.0,13.0,venue outline
+way/1091623824,Trung tâm Giáo dục thường xuyên quận 7,school,A,8,1837,1.018,49.8,4.6,venue outline
+way/1091623824,Trung tâm Giáo dục thường xuyên quận 7,school,D,8,1804,1.0,3.7,3.7,venue outline
+way/1091623825,Trường Trung học cơ sở Nguyễn Hiền,school,A,8,1880,1.001,72.4,3.2,venue outline
+way/1091623825,Trường Trung học cơ sở Nguyễn Hiền,school,D,8,1878,1.0,3.1,3.1,venue outline
+way/1156381702,Trung tâm Chính trị phường Tân Mỹ,school,A,8,1509,0.973,36.4,3.7,venue outline
+way/1156381702,Trung tâm Chính trị phường Tân Mỹ,school,D,8,1550,1.0,3.5,3.5,venue outline
+way/1156525354,Trường Tiểu học - Trung học cơ sở - Trung học phổ thông Nam Sài Gòn,school,A,8,1209,1.08,30.5,0.0,venue outline
+way/1156525354,Trường Tiểu học - Trung học cơ sở - Trung học phổ thông Nam Sài Gòn,school,D,8,1120,1.0,0.0,0.0,venue outline
+way/1157248742,Bệnh viện Phương Nam,hospital,A,8,1163,1.014,22.9,0.0,venue outline
+way/1157248742,Bệnh viện Phương Nam,hospital,D,8,1147,1.0,0.0,0.0,venue outline
+way/1157449244,The ABC International School,school,A,8,894,0.97,62.6,9.1,venue outline
+way/1157449244,The ABC International School,school,D,8,974,1.0,5.7,5.7,venue outline
+way/1157459632,Trường Đinh Thiện Lý,school,A,8,1161,0.961,65.2,10.7,venue outline
+way/1157459632,Trường Đinh Thiện Lý,school,D,8,1215,1.0,10.6,10.6,venue outline
+way/1159204529,Trường Tiểu học Đinh Bộ Lĩnh,school,A,8,1363,1.065,26.4,0.0,venue outline
+way/1159204529,Trường Tiểu học Đinh Bộ Lĩnh,school,D,8,1280,1.0,0.0,0.0,venue outline
+way/1229211051,"Trường Mầm non - Tiểu học - Trung học cơ sở Pathway Tuệ Đức - Cơ sở Eco Green, Quận 7",school,A,8,1183,0.845,45.8,12.8,venue outline
+way/1229211051,"Trường Mầm non - Tiểu học - Trung học cơ sở Pathway Tuệ Đức - Cơ sở Eco Green, Quận 7",school,D,8,1377,1.0,7.8,7.8,venue outline
+way/1238370070,Trường Trung học cơ sở Tăng Bạt Hổ,school,A,8,2395,0.969,31.8,3.8,venue outline
+way/1238370070,Trường Trung học cơ sở Tăng Bạt Hổ,school,D,8,2472,1.0,3.3,3.3,venue outline
+way/1293018232,Trường Quốc tế Việt Úc - Cơ sở Riverside,school,A,8,1390,1.062,40.1,0.0,venue outline
+way/1293018232,Trường Quốc tế Việt Úc - Cơ sở Riverside,school,D,8,1309,1.0,0.0,0.0,venue outline
+way/1308105266,Trường Tiểu học Phú Thuận,school,A,8,1431,0.895,37.7,5.3,venue outline
+way/1308105266,Trường Tiểu học Phú Thuận,school,D,8,1556,1.0,1.9,1.9,venue outline
+way/1308105299,Trường Trung học cơ sở Huỳnh Tấn Phát,school,A,8,1392,1.034,32.4,2.2,venue outline
+way/1308105299,Trường Trung học cơ sở Huỳnh Tấn Phát,school,D,8,1346,1.0,2.0,2.0,venue outline
+way/1308395604,Trường Tiểu học Lê Anh Xuân,school,A,8,1401,1.033,19.3,3.4,venue outline
+way/1308395604,Trường Tiểu học Lê Anh Xuân,school,D,8,1356,1.0,3.2,3.2,venue outline
+way/1308395633,Trường Song ngữ Quốc tế EMASI Nam Long,school,A,8,1941,1.028,48.3,5.1,venue outline
+way/1308395633,Trường Song ngữ Quốc tế EMASI Nam Long,school,D,8,1888,1.0,4.7,4.7,venue outline
+way/1308462619,Trường Tiểu học Đinh Bộ Lĩnh,school,A,8,1240,0.987,29.4,3.6,venue outline
+way/1308462619,Trường Tiểu học Đinh Bộ Lĩnh,school,D,8,1261,1.0,2.7,2.7,venue outline
+way/1308559991,Trường Tiểu học Kim Đồng,school,A,8,1318,1.024,45.8,3.4,venue outline
+way/1308559991,Trường Tiểu học Kim Đồng,school,D,8,1316,1.0,2.5,2.5,venue outline
+way/1411361898,Chợ Phú Thuận,marketplace,A,8,1129,1.04,22.2,10.0,venue outline
+way/1411361898,Chợ Phú Thuận,marketplace,D,8,1089,1.0,8.3,8.3,venue outline

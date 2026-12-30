@@ -1,0 +1,17 @@
+digraph S {
+  rankdir=TB; nodesep=0.3; ranksep=0.35; fontname="DejaVu Sans";
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, margin="0.2,0.1", width=5.6];
+  edge [color="#475569", penwidth=1.4];
+  s0 [label="BƯỚC 0 · Cài phần mềm (Python, VS Code, QGIS)", fillcolor="#fef3c7"];
+  s1 [label="BƯỚC 1 · Giải nén zip, mở PowerShell trong thư mục smartmap-ops", fillcolor="#fef3c7"];
+  s2 [label="BƯỚC 2 · Tạo môi trường + cài thư viện (pip install)", fillcolor="#e0e7ff"];
+  s3 [label="BƯỚC 3 · python -m pytest -q   →  phải thấy 12 passed", fillcolor="#e0e7ff"];
+  s4 [label="BƯỚC 4 · python run_pipeline.py   →  sinh toàn bộ kết quả", fillcolor="#e0e7ff"];
+  s5 [label="BƯỚC 5 · Xem kết quả: dashboard (localhost) + QGIS + findings.md", fillcolor="#fce7f3"];
+  s6 [label="BƯỚC 6 · python -m scripts.data_collection  (cần mạng)\nrồi đổi data_dir trong config/area.yaml, chạy lại bước 4", fillcolor="#e0e7ff"];
+  s7 [label="BƯỚC 7 · Đi khảo sát lối vào → data/survey/entrances_field.csv", fillcolor="#dcfce7"];
+  s8 [label="BƯỚC 8 · Kiểm tay 72 ca → operations/reviews.csv, chạy lại bước 4", fillcolor="#dcfce7"];
+  s9 [label="BƯỚC 9 · (Tùy chọn) Power BI · SQL · Notebook", fillcolor="#f1f5f9"];
+  s10 [label="BƯỚC 10 · Đưa lên GitHub, ghi rõ có dùng AI hỗ trợ", fillcolor="#f1f5f9"];
+  s0->s1->s2->s3->s4->s5->s6->s7->s8->s9->s10;
+}

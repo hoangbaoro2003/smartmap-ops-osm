@@ -1,0 +1,10 @@
+﻿rule,issue_type,sampled,confirmed,false_positive,needs_investigation,not_reviewed,precision,ci95_low,ci95_high
+M1,category_mismatch,1,0,0,0,1,,,
+M1,poi_missing_name,10,0,0,0,10,,,
+M2,suspected_duplicate,6,0,0,0,6,,,
+M3,poi_far_from_road,5,0,0,0,5,,,
+M4,no_entrance_evidence,10,0,0,0,10,,,
+M5,major_road_missing_name,10,0,0,0,10,,,
+M5,road_near_miss,10,0,0,0,10,,,
+M6,access_unknown_near_venue,10,0,0,0,10,,,
+M7,centre_pin_far_from_road,10,0,0,0,10,,,
