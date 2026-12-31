@@ -5,7 +5,7 @@ review, issue tracking and reporting. Personal portfolio project, not affiliated
 
 ## Case study
 
-[Read the SmartMap Ops case study (PDF)](case-study/SmartMap_Ops_Case_Study.pdf)
+[Read the SmartMap Ops case study (PDF)](case-study/SmartMap_EN.pdf)
 
 ### Diagrams
 
